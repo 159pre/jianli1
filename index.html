@@ -1,0 +1,230 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>李博稠 | 课程自我介绍</title>
+  <style>
+    :root {
+      --bg1: #fffaf2;
+      --bg2: #ffe9cc;
+      --ink: #1f2937;
+      --muted: #6b7280;
+      --brand: #c2410c;
+      --brand2: #0f766e;
+      --card: rgba(255, 255, 255, 0.88);
+      --line: rgba(194, 65, 12, 0.2);
+      --shadow: 0 14px 40px rgba(31, 41, 55, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Trebuchet MS", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background:
+        radial-gradient(1200px 500px at 0% -10%, #ffd6a5 0%, transparent 55%),
+        radial-gradient(1000px 500px at 100% -20%, #a7f3d0 0%, transparent 60%),
+        linear-gradient(180deg, var(--bg1), var(--bg2));
+      min-height: 100vh;
+    }
+
+    .hero {
+      width: min(1100px, 94vw);
+      margin: 26px auto 0;
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      backdrop-filter: blur(5px);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .profile {
+      padding: 24px;
+      text-align: center;
+      align-self: start;
+      position: sticky;
+      top: 14px;
+    }
+
+    .avatar {
+      width: 165px;
+      height: 165px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      box-shadow: 0 12px 28px rgba(194, 65, 12, 0.32);
+      animation: float 3.5s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    h1 { margin: 14px 0 6px; font-size: 2rem; }
+    .sub { margin: 0; color: var(--muted); }
+
+    .chip {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #fed7aa, #bbf7d0);
+      color: #7c2d12;
+      font-weight: 700;
+      font-size: 0.86rem;
+    }
+
+    .content { padding: 24px; }
+
+    .section + .section {
+      margin-top: 18px;
+      padding-top: 18px;
+      border-top: 1px dashed var(--line);
+    }
+
+    .section h2 {
+      margin: 0 0 8px;
+      font-size: 1.1rem;
+      color: var(--brand);
+      letter-spacing: 0.3px;
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 6px 10px;
+    }
+
+    .k { color: var(--muted); }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .shot {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+
+    .shot img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+
+    .shot:hover img { transform: scale(1.05); }
+
+    .cap {
+      padding: 8px 10px;
+      font-size: 0.9rem;
+      color: #374151;
+      background: #fff;
+    }
+
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li + li { margin-top: 6px; }
+
+    .footer {
+      margin-top: 22px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .profile { position: static; }
+      .gallery { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <aside class="card profile">
+      <img src="avatar.jpg.jpg" alt="李博稠头像" class="avatar" />
+      <h1>李博稠</h1>
+      <p class="sub">发酵工程</p>
+      <p class="chip">自我介绍</p>
+    </aside>
+
+    <main class="card content">
+      <section class="section">
+        <h2>基本信息</h2>
+        <div class="meta">
+          <div class="k">姓名</div><div>李博稠</div>
+          <div class="k">专业</div><div>发酵工程</div>
+          <div class="k">家乡</div><div>广东湛江</div>
+          <div class="k">兴趣</div><div>阅读</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>家乡印象</h2>
+        <p>赤坎老街沉淀了湛江的历史建筑风貌与生活记忆，东海岛以开阔海岸线和细腻沙滩展现自然魅力。</p>
+        <div class="gallery">
+          <figure class="shot">
+            <img src="chikan.jpg" alt="赤坎老街" />
+            <figcaption class="cap">赤坎老街 · 历史与烟火气并存</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="donghai.jpg" alt="东海岛" />
+            <figcaption class="cap">东海岛 · 海风与海岸线</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>家乡小吃</h2>
+        <ul>
+          <li>湛江生蚝：海味鲜甜，口感饱满，是当地代表海鲜之一。</li>
+          <li>白切鸡：讲究食材本味，鸡肉紧实鲜嫩。</li>
+          <li>簸箕炊：米香浓郁、口感软糯，通常搭配蒜蓉酱油，层次丰富。</li>
+        </ul>
+        <div class="gallery">
+          <figure class="shot">
+            <img src="shenghao.jpg" alt="湛江生蚝" />
+            <figcaption class="cap">湛江生蚝 · 鲜甜饱满</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="baiqieji.jpg" alt="白切鸡" />
+            <figcaption class="cap">白切鸡 · 鲜嫩紧实</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="bojicui.jpg" alt="簸箕炊" />
+            <figcaption class="cap">簸箕炊 · 米香软糯，蘸料更香</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>研究方向</h2>
+        <ul>
+          <li>益生元与肠道菌群结构：研究益生元如何选择性促进有益菌增殖，抑制有害菌并恢复菌群平衡。</li>
+          <li>代谢产物、屏障功能与免疫调控：重点关注短链脂肪酸（SCFAs）等代谢物对肠道屏障完整性及抗炎反应的影响。</li>
+          <li>益生元构效关系：分析分子量、单糖组成等结构特征，解释结构差异如何决定生物学功能与应用效果。</li>
+        </ul>
+      </section>
+
+          </main>
+  </div>
+</body>
+</html>
+
+
+
+
